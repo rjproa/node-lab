@@ -1,0 +1,14 @@
+# dependencias
+node_modules/
+
+# variables de entorno
+.env
+
+# carpetas
+dist/
+requests/
+.vscode/
+
+# archivos
+mongo.js
+nota.txt
